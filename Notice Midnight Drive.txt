@@ -1,0 +1,262 @@
+MIDNIGHT DRIVE - NOTICE (version 3)
+===================================
+
+Jeu de course en 3D pour Nintendo 3DS, y compris les anciens modèles.
+Le jeu s'appelait avant "GT Racing 3DS". Il a maintenant un nouveau
+nom et un logo : MIDNIGHT DRIVE.
+
+Il faut une console déjà préparée pour les jeux faits maison
+(logiciel "Luma3DS"). Si ce n'est pas le cas, le guide de référence
+est sur le site 3ds.hacks.guide
+
+Votre ancienne partie (voitures, crédits, records) est reprise
+automatiquement : le jeu la copie dans son nouveau dossier au premier
+lancement.
+
+
+QUOI DE NEUF DANS LA VERSION 3
+------------------------------
+- Nouveau nom : Midnight Drive, avec votre logo au lancement et
+  dans les menus.
+- Quitter le jeu est maintenant rapide : le jeu s'arrête tout de suite.
+  Vous pouvez aussi appuyer directement sur le bouton POWER (OFF) de
+  la console : elle s'éteint normalement.
+- Les autoroutes ont été entièrement refaites. Elles ne sont plus une
+  seule boucle : c'est un RÉSEAU sans fin qui se crée pendant que
+  vous roulez (voir la partie 5).
+- Les objets qui flottaient dans le ciel au-dessus de la route
+  (panneaux, ponts, lampadaires) sont corrigés.
+- 10 livrées de course (couleurs, numéros, bandes, faux sponsors)
+  pour chaque voiture (voir la partie 6).
+- Importer ses MP3 depuis la carte SD marche enfin bien : vous
+  choisissez vous-même vos fichiers dans la console (partie 7).
+- 3 nouvelles radios avec vos 9 morceaux : Radio Banjo, Radio Rock,
+  Radio Techno. Les anciennes radios ont été retirées.
+
+
+1. INSTALLER LE JEU (choisissez UNE des deux méthodes)
+------------------------------------------------------
+
+Méthode A : fichier .cia (conseillée, icône sur le menu de la console)
+  1. Copiez MidnightDrive.cia sur la carte SD de la console.
+  2. Sur la console, ouvrez l'application FBI.
+  3. Choisissez "SD", puis le fichier MidnightDrive.cia.
+  4. Choisissez "Install CIA" (installer) et validez avec A.
+  5. Revenez au menu HOME : le jeu y est.
+  (Midnight Drive a maintenant son propre numéro d'identité : il ne
+   remplace plus aucun autre jeu. Votre ancienne partie est reprise
+   automatiquement. L'ancienne icône "GT Racing", si elle est
+   encore là, peut être supprimée dans FBI, rubrique "Titles".)
+
+Méthode B : fichier .3dsx
+  1. Copiez MidnightDrive.3dsx dans le dossier "3ds" de la carte SD.
+  2. Ouvrez le "Homebrew Launcher".
+  3. Lancez "Midnight Drive".
+
+Le jeu est gros (environ 27 Mo) parce qu'il contient vos 9 morceaux
+de musique. L'installation peut prendre un peu de temps.
+
+
+2. AVOIR LE SON (à faire une seule fois)
+----------------------------------------
+  1. Appuyez en même temps sur L + croix BAS + SELECT.
+     Un menu s'ouvre (menu "Rosalina").
+  2. Choisissez "Miscellaneous options" (options diverses).
+  3. Choisissez "Dump DSP firmware" (copier le programme du son).
+  4. Appuyez sur B pour sortir, puis relancez le jeu.
+Sans ce fichier, il n'y a ni bruit de moteur ni musique.
+
+
+3. LES COMMANDES
+----------------
+  Pad circulaire ou croix ........ tourner
+  R .............................. accélérer
+  L .............................. freiner, puis marche arrière
+  A / B .......................... en boîte automatique : A accélère,
+                                   B freine (comme R et L)
+                                   en boîte manuelle : A monte une
+                                   vitesse, B en descend une
+  Y .............................. frein à main
+  Croix bas ...................... regarder derrière
+  X .............................. changer de caméra (4 vues)
+  SELECT ......................... replacer la voiture sur la piste
+  START .......................... pause
+  Croix haut (autoroute) ......... radio suivante
+  Écran tactile .................. aides, radio (autoroute)
+  Curseur 3D ..................... relief
+
+
+4. POUR BIEN DÉMARRER
+---------------------
+Menu "Options et aides", puis "Aides à la conduite", puis
+"Préréglage débutant" : la voiture freine et vous aide à tourner.
+Il suffit presque de tenir R. Retirez ensuite les aides une par une.
+
+Les aides :
+  ABS ..................... les roues ne se bloquent pas au freinage
+  Antipatinage (TCS) ...... les roues ne patinent pas à l'accélération
+  Stabilité (ESP) ......... évite les têtes-à-queue
+  Trajectoire idéale ...... repères sur la piste (rouge = freinez)
+  Aide au freinage ........ la voiture freine avant les virages
+  Aide à la direction ..... la voiture suit la bonne trajectoire
+  Boîte de vitesses ....... automatique ou manuelle
+
+
+5. LES AUTOROUTES SANS FIN (NOUVEAU)
+------------------------------------
+Menu principal, "Autoroute infinie". 2 réseaux : Autobahn (de jour)
+et Tunnel de Nuit.
+
+Ce n'est plus une boucle. Le jeu invente la route PENDANT que vous
+roulez, et le réseau est différent à chaque départ :
+  - des bifurcations : la route se sépare en deux, vous choisissez
+    à gauche ou à droite ;
+  - des sorties à gauche et à droite, avec une voie de sortie qui
+    s'écarte de la route principale ;
+  - de 2 à 4 voies, des ponts, des passages au-dessus de la route,
+    des tunnels, des panneaux au-dessus de la chaussée ;
+  - des paysages qui changent : plaine, forêt, désert, bord de mer,
+    montagne (de jour) ; centre-ville, baie, banlieue (de nuit).
+Vous n'êtes jamais obligé de suivre un seul chemin : à chaque
+bifurcation, vous pouvez changer de direction.
+
+Comment choisir sa sortie :
+  - Écran du haut : un cadre "SORTIE À DROITE" (ou À GAUCHE) donne
+    la distance et les deux destinations (la route tout droit, et la
+    sortie). Quand la sortie est proche, une barre clignote.
+  - Écran du bas : une petite carte tourne avec vous. La route
+    principale est en blanc, la sortie en orange, les autres voitures
+    sont des points.
+  - Pour prendre la sortie, serrez à droite (ou à gauche) sur la
+    voie de sortie avant le point de séparation. Pour l'ignorer,
+    restez sur la route principale.
+Les panneaux au-dessus de la route montrent des flèches et les noms
+des destinations (noms inventés).
+
+Les points, le combo et les crédits fonctionnent comme avant :
+doublez au plus près des voitures sans les toucher.
+Pour finir : START, puis "Terminer : voir le score".
+
+
+6. LIVRÉES DE COURSE (NOUVEAU)
+------------------------------
+Dans le garage ("Mon garage"), ligne "Livrée" : avec gauche/droite
+vous choisissez la peinture. Il y a toujours les couleurs unies, et
+maintenant 10 livrées de course avec numéro de course, bandes et faux
+sponsors (tous inventés) :
+  Rouge Sprint (n°7), Bleu Endurance (n°24), Noir Nocturne (n°1),
+  Jaune Rallye (n°11), Blanc Grand Prix (n°5), Vert Classique (n°3),
+  Orange Turbo (n°88), Violet Néon (n°66), Argent Flèche (n°12),
+  Turquoise Damier (n°42).
+La livrée est visible sur la voiture dans le garage et en course
+(capot, portières, toit, arrière). Chaque voiture garde sa livrée.
+Repeindre coûte 500 crédits.
+
+
+7. MUSIQUE, RADIOS ET VOS PROPRES MP3
+-------------------------------------
+Menu : une musique d'ambiance joue dans les menus
+  (Options : musique du menu Oui/Non, volume).
+
+Radios de l'autoroute : 4 stations.
+  1. Radio Banjo   : "A Little More Day", "Two-Step up the Mountain",
+                     "Plein Gaz, Plein Gaz"
+  2. Radio Rock    : "Come Back, Darling", "Beyond the Border",
+                     "Hass, du kannst mich nicht"
+  3. Radio Techno  : "Peak-Drive", "Shivers", "Davinci Instrumental
+                     Jumpstyle 180 BPM"
+  4. Mes MP3       : les musiques que vous importez vous-même
+  Ces 9 morceaux sont ceux que vous m'avez envoyés. Pour que le jeu
+  reste assez petit pour la console, ils sont enregistrés en qualité
+  un peu réduite (16 000 Hz). Changez de station avec la croix haut
+  ou avec les boutons de l'écran tactile ("<", ">", "Suivant" pour
+  passer au morceau suivant).
+
+Importer vos musiques depuis la carte SD :
+  1. Sur votre ordinateur, mettez vos fichiers .mp3 (ou .wav) sur la
+     carte SD, dans le dossier que vous voulez (même à la racine).
+  2. Remettez la carte dans la console et lancez le jeu.
+  3. Menu "Options et aides", puis "Mes MP3 : choisir sur la carte SD".
+  4. Un petit explorateur de fichiers s'ouvre sur la carte SD :
+       Croix haut/bas ... se déplacer dans la liste
+       A ................ ouvrir un dossier, ou cocher / décocher
+                          un fichier ("choisi")
+       X ................ cocher tous les fichiers du dossier
+       Y ................ importer les fichiers choisis
+       B ................ dossier précédent, ou retour au menu
+     Les fichiers déjà convertis indiquent "déjà fait".
+  5. Après Y, le jeu convertit vos morceaux (une seule fois pour
+     chaque fichier). Une barre montre l'avancement ; B arrête.
+     Sur une ancienne 3DS, cela peut prendre plusieurs minutes par
+     morceau : laissez la console branchée et attendez la fin.
+  6. Ensuite, choisissez la station "Mes MP3" : vos morceaux passent
+     l'un après l'autre. Le menu "Options et aides" indique combien de
+     morceaux sont prêts.
+  Conseils : donnez des noms de fichier courts (moins de 50 lettres)
+  et mettez au maximum 60 morceaux. Chaque morceau converti prend de la
+  place sur la carte SD (environ 5 Mo par minute de musique).
+  "Effacer mes MP3 importés" (même menu) enlève les morceaux
+  convertis ; vos fichiers d'origine ne sont jamais touchés.
+
+
+8. LES AUTRES MODES DE JEU
+--------------------------
+Course rapide    : choisissez circuit, voiture, tours, adversaires,
+                   difficulté (Facile, Normal, Difficile, Expert)
+                   et météo (Soleil ou Pluie).
+
+Mode Carrière    : vous commencez avec la Lutin 1.2 et 6 000 crédits.
+                   Gagnez des courses, achetez et améliorez des voitures.
+                   - Championnats : 6 coupes (la dernière, le "Tour des
+                     Légendes", utilise les 6 derniers circuits)
+                   - Permis : réussissez les 2 épreuves d'un niveau
+                     (B, puis A, puis S) pour débloquer les coupes
+                   - Concessionnaire, garage (livrées), atelier (pièces)
+
+Contre-la-montre : battez vos records et votre "fantôme".
+                   Médailles bronze, argent et or. Avec toutes les
+                   aides on peut viser l'argent ; l'or demande de
+                   piloter soi-même. Un tour hors piste ne compte pas.
+
+12 circuits :
+  Anneau d'Azur, Forêt des Pins, Côte d'Argent, Désert Rouge,
+  Col du Lynx, Néon City, Boucle des Cimes, Autodrome Royal,
+  Circuit des Ardennes, Val du Tire-Bouchon,
+  Grand Prix de la Riviera, Autodrome des Tropiques.
+
+10 voitures : Lutin 1.2, Mistral RS, Renard 4x4, Kaze GT, Brutus V8,
+  Volta E, Falcone 430, Éclair LM, Cigale, Mimosa.
+
+Météo : dans "Réglages" avant une course (ou dans "Options" pour
+  la Carrière), choisissez Soleil ou Pluie. La pluie ajoute des
+  gouttes, des traînées, des essuie-glaces et un ciel gris, mais
+  l'adhérence de la voiture ne change pas.
+
+
+9. SAUVEGARDE ET PROBLÈMES
+--------------------------
+La partie est enregistrée sur la carte SD : dossier 3ds/MidnightDrive
+(l'ancien dossier 3ds/GTRacing3DS n'est plus utilisé ; le jeu y
+reprend votre partie une seule fois, au premier lancement).
+Pour recommencer à zéro : Options, "Effacer la sauvegarde".
+
+Pas de son ni de musique : voir la partie 2.
+Le jeu rame : mettez le curseur 3D à zéro, ou choisissez Soleil
+  (la pluie dessine un peu plus de choses à l'écran).
+La radio "Mes MP3" est vide : il faut d'abord choisir et convertir
+  vos fichiers (partie 7).
+Le jeu ne s'arrête pas bien : dites-moi exactement ce que vous voyez.
+
+IMPORTANT : cette version a été essayée sur un émulateur (logiciel qui
+imite la 3DS) et sur ordinateur, pas sur une vraie console. Ces points
+restent donc à vérifier chez vous :
+  - la fermeture rapide du jeu et l'extinction avec le bouton OFF ;
+  - le son et les radios (l'émulateur n'a pas de son) ;
+  - la fluidité sur une ancienne 3DS sur les autoroutes ;
+  - la vitesse de conversion des MP3.
+Dites-moi ce qui ne va pas et je corrigerai.
+
+Voitures, circuits, marques, sponsors et destinations du jeu sont
+inventés. Les 9 morceaux des radios sont ceux que vous avez fournis
+(vos propres musiques). La musique des menus est originale.
+Le décodeur MP3 utilisé (minimp3) est dans le domaine public.
